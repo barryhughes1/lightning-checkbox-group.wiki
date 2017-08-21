@@ -11,7 +11,6 @@ TUTORIAL TO MAKE THIS FUNCTIONALITY WITHOUT CLONING
 STEP 1. Create a new Lightning Component called 'Checkbox_Element'
 
 `<aura:component access="global">`
-    
     `<aura:attribute name="fieldName" type="String" default="" />`
     `<aura:attribute name="fieldLabel" type="String" default="" />`
     `<aura:attribute name="fieldParentFieldSet" type="String" default="" />`
@@ -29,6 +28,6 @@ STEP 1. Create a new Lightning Component called 'Checkbox_Element'
         `<span class="slds-checkbox--faux" />`
         `<span class="slds-form-element__label">{!v.fieldLabel}</span>`
     `</label>`
-    
 `</aura:component>` 
+
 AND SAVE!
