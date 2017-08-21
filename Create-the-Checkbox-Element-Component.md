@@ -21,9 +21,9 @@ STEP 1. Create a new Lightning Component called 'Checkbox_Element'
    
       <label class="slds-checkbox">
         <ui:inputCheckbox aura:Id="chkbox" 
-                                              `value="{!v.fieldValue}" 
-                                              `change="{!c.onCheck}" 
-                                              `disabled="{!v.fieldDisabled}" />
+                          value="{!v.fieldValue}" 
+                          change="{!c.onCheck}" 
+                          disabled="{!v.fieldDisabled}" />
         <span class="slds-checkbox--faux" />
         <span class="slds-form-element__label">{!v.fieldLabel}</span>
       </label>
