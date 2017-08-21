@@ -10,25 +10,25 @@ TUTORIAL TO MAKE THIS FUNCTIONALITY WITHOUT CLONING
 
 STEP 1. Create a new Lightning Component called 'Checkbox_Element'
 
-<aura:component access="global">
+`<aura:component access="global">`
     
-    <aura:attribute name="fieldName" type="String" default="" />
-    <aura:attribute name="fieldLabel" type="String" default="" />
-    <aura:attribute name="fieldParentFieldSet" type="String" default="" />
-    <aura:attribute name="fieldValue" type="Boolean" default="false" />
-    <aura:attribute name="fieldDisabled" type="Boolean" default="false" />
+    `<aura:attribute name="fieldName" type="String" default="" />`
+    `<aura:attribute name="fieldLabel" type="String" default="" />`
+    `<aura:attribute name="fieldParentFieldSet" type="String" default="" />`
+    `<aura:attribute name="fieldValue" type="Boolean" default="false" />`
+    `<aura:attribute name="fieldDisabled" type="Boolean" default="false" />`
     
-    <!-- Step 9: Register the change event -->
+    `<!-- Step 9: Register the change event -->`
 
         
-    <label class="slds-checkbox">
-        <ui:inputCheckbox aura:Id="chkbox" 
-                                              value="{!v.fieldValue}" 
-                                              change="{!c.onCheck}" 
-                                              disabled="{!v.fieldDisabled}" />
-        <span class="slds-checkbox--faux" />
-        <span class="slds-form-element__label">{!v.fieldLabel}</span>
-    </label>
+    `<label class="slds-checkbox">`
+        `<ui:inputCheckbox aura:Id="chkbox" `
+                                              `value="{!v.fieldValue}" `
+                                              `change="{!c.onCheck}" `
+                                              `disabled="{!v.fieldDisabled}" />`
+        `<span class="slds-checkbox--faux" />`
+        `<span class="slds-form-element__label">{!v.fieldLabel}</span>`
+    `</label>`
     
-</aura:component> 
+`</aura:component>` 
 AND SAVE!
