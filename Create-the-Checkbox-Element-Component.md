@@ -17,16 +17,16 @@ STEP 1. Create a new Lightning Component called 'Checkbox_Element'
       <aura:attribute name="fieldValue" type="Boolean" default="false" />
       <aura:attribute name="fieldDisabled" type="Boolean" default="false" />
     
-      `<!-- Step 9: Register the change event -->`
+      <!-- Step 9: Register the change event -->
    
-      `<label class="slds-checkbox">`
-        `<ui:inputCheckbox aura:Id="chkbox" `
-                                              `value="{!v.fieldValue}" `
-                                              `change="{!c.onCheck}" `
-                                              `disabled="{!v.fieldDisabled}" />`
-        `<span class="slds-checkbox--faux" />`
-        `<span class="slds-form-element__label">{!v.fieldLabel}</span>`
-      `</label>`
-    `</aura:component>` 
+      <label class="slds-checkbox">
+        <ui:inputCheckbox aura:Id="chkbox" 
+                                              `value="{!v.fieldValue}" 
+                                              `change="{!c.onCheck}" 
+                                              `disabled="{!v.fieldDisabled}" />
+        <span class="slds-checkbox--faux" />
+        <span class="slds-form-element__label">{!v.fieldLabel}</span>
+      </label>
+    </aura:component>
 
 AND SAVE!
