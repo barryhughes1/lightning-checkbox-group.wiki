@@ -8,7 +8,7 @@ label - field label fieldParentFieldSet - name of the attribute to hold the valu
 
 TUTORIAL TO MAKE THIS FUNCTIONALITY WITHOUT CLONING
 
-STEP 1. Create a new Lightning Component called 'Checkbox_Element'
+Create a new Lightning Component called 'Checkbox_Element'
 
     <aura:component access="global">
       <aura:attribute name="fieldName" type="String" default="" />
@@ -17,7 +17,7 @@ STEP 1. Create a new Lightning Component called 'Checkbox_Element'
       <aura:attribute name="fieldValue" type="Boolean" default="false" />
       <aura:attribute name="fieldDisabled" type="Boolean" default="false" />
     
-      <!-- Step 9: Register the change event -->
+      <!-- Step 9: Register the change event ... to be added in Step 9 -->
    
       <label class="slds-checkbox">
         <ui:inputCheckbox aura:Id="chkbox" 
@@ -29,12 +29,13 @@ STEP 1. Create a new Lightning Component called 'Checkbox_Element'
       </label>
     </aura:component>
 
-AND SAVE!
+Save the component.
 
+Click 'Create' in the Controller option on the Left Hand Side. Replace contents of the Controller with the following:
 
     ({
       onCheck: function(component) {
-    	// Step 8
+    	// TO be completed in Step 8
       }
     })
 
