@@ -30,3 +30,12 @@ STEP 1. Create a new Lightning Component called 'Checkbox_Element'
     </aura:component>
 
 AND SAVE!
+
+
+    ({
+      onCheck: function(component) {
+    	// Step 8
+      }
+    })
+
+AND SAVE!
