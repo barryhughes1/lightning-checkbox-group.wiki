@@ -1,13 +1,16 @@
-Here we will create a Checkbox group component that takes in options as a parameter list.
+Welcome to the hands-on tutorial to create reusable lightning components.
 
-Describe solution
-Image
-Example of where used
-Lightning Base Components blurb
+The final solution is to create 2 components, one allowing for the selection of one or more checkboxes and the other to display a list of records that can be filtered based on values passed in to it.
 
-Checkbox group, with 'All' option, available as a Lightning Component
+The checkbox component will consist of 3 nested components. The administrator will be allowed to configure the list of options by selecting a picklist field in an object OR adding their own values. The Checkbox component will also include an optional 'All' option that will disable all other checkbox options in the group.
 
-The 'CheckboxDemoApp.app' will launch a demo of the checkbox group.
+The app builder will be used to create the final solution using the 2 components and setting parameters to determine final behaviour.
+
+<<IMAGE OF FINAL SOLUTION>>
+
+
+
+NOTE
 
 The 'Filter_CheckboxGroup' contains the checkbox group and has the attributes:
 
