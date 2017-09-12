@@ -6,7 +6,8 @@ The checkbox component will consist of 3 nested components. The administrator wi
 
 The app builder will be used to create the final solution using the 2 components and setting parameters to determine final behaviour.
 
-<<IMAGE OF FINAL SOLUTION>>
+
+![screengrab of final solution with 2 components side-by-side](https://devinthecloud.files.wordpress.com/2017/09/surfforce_final.png)
 
 
 
